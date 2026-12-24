@@ -34,3 +34,6 @@ Thumbs.db
 *.xlsx
 *.xls
 .env
+
+# CodeGraph local index (rebuilt per machine with `codegraph init`)
+.codegraph/
